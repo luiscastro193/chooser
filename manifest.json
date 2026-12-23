@@ -3,9 +3,7 @@
 	"start_url": ".",
 	"display": "fullscreen",
 	"icons": [
-		{"src": "https://luiscastro193.github.io/favicon.svg", "type": "image/svg+xml", "sizes": "any", "purpose": "any maskable"},
-		{"src": "https://luiscastro193.github.io/favicon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any maskable"},
-		{"src": "https://luiscastro193.github.io/favicon-192.png", "type": "image/png", "sizes": "192x192", "purpose": "any maskable"}
+		{"src": "https://luiscastro193.github.io/favicon.svg", "type": "image/svg+xml", "sizes": "any", "purpose": "any maskable"}
 	],
 	"background_color": "black"
 }
